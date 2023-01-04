@@ -1,8 +1,12 @@
-### Sztorm32-Lite
-
 This is a simplified version of the project, not changing the internal WG2X implementation of the gimbal part, but taking over the control.
 
-The project aims to provide a dedicated firmware for ESP32 Vroom. At the current stage, it is possible to receive the gimbal status and issue commands by an USB-TTL interface, soldered as explained in the following photo:
+The project aims to provide a dedicated firmware for ESP32 Vroom. 
+
+# Flashing the ESP32
+
+[[https://github.com/maciek252/Sztorm32/blob/main/photo/WG2X_flashESP32.jpg]]
+
+# Listening to original protocol and issuing commands from a PC
 
 [[https://github.com/maciek252/Sztorm32/blob/main/photo/WG2Xboard.jpg]]
 
