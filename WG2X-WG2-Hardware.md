@@ -15,6 +15,22 @@ The connections with the MCU are (pin labels for STM32F103):
 - AM2827 motor controller: 3-PWM for controlling the phases, 3PWMs for disabling the stand-by (high impedance) for every phase, PA8, PA9, PA10 for PWMs, PB13, PB14, PB15 for complementary PWMs enabling the driver
 - current sensors: two resistor sensors + an operational amplifier, the MCU pins PA0 and PA4
 
+ESP32 pins:
+
+- 16 powered if an USB cable is connected
+- 18 main power button
+- 19 power off
+
+- 27 green front led 
+- 14 red front led
+- 32 blue front led
+- 23 green side led
+- 25 red side led
+
+- 16 serial RX to STM32
+- 17 serial TX to STM32
+
+- 26 left button
 
 ### the pitch board
 
@@ -28,3 +44,18 @@ The connections with the MCU are (pin labels for STM32F103):
     SCL/SCK -> PB3
     CS -> PB8
 - Serial - 
+
+
+## LEDs
+
+There are two multi-colored LEDs on the main board. They are controlled by the ESP32.
+
+## USB socket
+
+Connected to STM32.
+
+### inter-module connections pinout
+
+Yaw<->Roll:    TX RX GND GND +3.3V +3.3V +VBAT +VBAT
+Roll<->Pitch   TX RX GND GND +3.3V +VBAT
+Pitch<->IMU    it's SPI + 3.3V + GND
