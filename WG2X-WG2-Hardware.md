@@ -15,6 +15,7 @@ The connections with the MCU are (pin labels for STM32F103):
 - AM2827 motor controller: 3-PWM for controlling the phases, 3PWMs for disabling the stand-by (high impedance) for every phase, PA8, PA9, PA10 for PWMs, PB13, PB14, PB15 for complementary PWMs enabling the driver
 - current sensors: two resistor sensors + an operational amplifier, the MCU pins PA0 and PA4
 
+
 ### the pitch board
 
 
