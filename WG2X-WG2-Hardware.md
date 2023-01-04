@@ -35,11 +35,11 @@ ESP32 pins:
 
 
 
-## LEDs
+# LEDs
 
 There are two multi-colored LEDs on the main board. They are controlled by the ESP32.
 
-## USB socket
+# USB socket
 
 Connected to STM32.
 
