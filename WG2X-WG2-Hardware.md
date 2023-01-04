@@ -43,7 +43,7 @@ There are two multi-colored LEDs on the main board. They are controlled by the E
 
 Connected to STM32.
 
-### the pitch board
+# the pitch board
 
 
 - MQ730 magnetic encoder: SPI1 (PA6: MISO, PA7: MOSI, PA5: SCK), PA1 as the chip select (CS)
@@ -57,7 +57,7 @@ Connected to STM32.
 - Serial - 
 
 
-### inter-module connections pinout
+# inter-module connections pinout
 
 - Yaw - Roll:    TX RX GND GND +3.3V +3.3V +VBAT +VBAT
 - Roll - Pitch   TX RX GND GND +3.3V +VBAT
