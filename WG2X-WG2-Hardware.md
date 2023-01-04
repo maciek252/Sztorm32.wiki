@@ -17,7 +17,8 @@ The connections with the MCU are (pin labels for STM32F103):
 
 ESP32 pins:
 
-- 16 powered if an USB cable is connected
+- 33 powered if an USB cable is connected
+- 16 something with power, unclear yet
 - 18 main power button
 - 19 power off
 
