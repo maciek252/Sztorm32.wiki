@@ -1,4 +1,4 @@
-## The hardware
+
 
 In the original hardware the MCUs are GD32 (a clone of STM32F103). Quart resonators on every board are running at 12 MHz.
 
@@ -32,6 +32,16 @@ ESP32 pins:
 
 - 26 left button
 
+
+
+## LEDs
+
+There are two multi-colored LEDs on the main board. They are controlled by the ESP32.
+
+## USB socket
+
+Connected to STM32.
+
 ### the pitch board
 
 
@@ -45,14 +55,6 @@ ESP32 pins:
     CS -> PB8
 - Serial - 
 
-
-## LEDs
-
-There are two multi-colored LEDs on the main board. They are controlled by the ESP32.
-
-## USB socket
-
-Connected to STM32.
 
 ### inter-module connections pinout
 
