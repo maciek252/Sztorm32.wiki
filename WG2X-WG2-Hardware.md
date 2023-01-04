@@ -58,6 +58,6 @@ Connected to STM32.
 
 ### inter-module connections pinout
 
-Yaw<->Roll:    TX RX GND GND +3.3V +3.3V +VBAT +VBAT
-Roll<->Pitch   TX RX GND GND +3.3V +VBAT
-Pitch<->IMU    it's SPI + 3.3V + GND
+- Yaw - Roll:    TX RX GND GND +3.3V +3.3V +VBAT +VBAT
+- Roll - Pitch   TX RX GND GND +3.3V +VBAT
+- Pitch - IMU    it's SPI + 3.3V + GND
