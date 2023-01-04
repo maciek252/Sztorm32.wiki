@@ -2,7 +2,7 @@
 
 In the original hardware the MCUs are GD32 (a clone of STM32F103). Quart resonators on every board are running at 12 MHz.
 
-### The motherboard (yaw axis)
+# The motherboard (yaw axis)
 
 The motherboard (and the control of the yaw axis) contains also some stuff for charging the lipo battery. It also has an ESP32 chip for controlling the wifi and bluetooth communication.
 
@@ -35,11 +35,11 @@ ESP32 pins:
 
 
 
-# LEDs
+## LEDs
 
 There are two multi-colored LEDs on the main board. They are controlled by the ESP32.
 
-# USB socket
+## USB socket
 
 Connected to STM32.
 
