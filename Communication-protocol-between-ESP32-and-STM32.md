@@ -35,19 +35,13 @@ FF is the force applied, between FF and 00
 
 * 02 40 02 05 02 - recenter the gimbal
 
+* 02 0f 00 - reset the gimbal (what exactly does it mean?)
+
 #### the gimbal's STM32F103 -> ESP32 (gimbal status)
 
 a telemetry frame:
 
-A5 5A 03 10 08 01 
-
-A3 35 - pitch pos
-
-C8 02 - roll pos
-
-F5 BB B8 - yaw pos
-
-CRC1 CRC2
+* **A5 5A** 03 10 08 01 A3 35 (pitch pos) C8 02 (roll pos) F5 BB B8 (yaw pos) **CRC1 CRC2**
 
 
 
