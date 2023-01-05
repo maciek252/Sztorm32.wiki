@@ -29,7 +29,20 @@ It is necessary to solder the following cables to ESP32:
 
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/WG2X_flashESP32.jpg" width=30% height=30% ></p>
 
+* GND - to any GND soldering pad, I've used the STM32's SWD port
+* EN - pin 9
+* TX - pin 41
+* RX - pin 40
+* CLK - pin 23
+
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/esp32-pinout-chip-ESP-WROOM-32.webp" width=70%  ></p>
+
+Then, entering into the ESP32 is somehow similar to STM32 as used in STorM32:
+
+1.   Connect the GND, RX and TX wires to the USB-TTL adapter board. 
+2.   Connect CLK and EN wires to GND
+3.   Disconnect from GND first EN and then CLK 
+4.   Now ESP should be in the bootloader mode, what can be confirmed by issuing the esptool chip_id from a linux console. The answer with the chip id and parameters should be returned.
 
 # Listening to original protocol and issuing commands from a PC
 
