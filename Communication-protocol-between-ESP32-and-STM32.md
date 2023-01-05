@@ -10,11 +10,11 @@ The general format of a frame (in both directions):
 
 **A5 5A** 02 0D 03 0D 64 00 **59 B4**
 
-**A5 5A** - the start marker
-02 0D - the id (maybe it has some structure)
-03 - number of the argument bytes
-0D 64 00 - the arguments
-**59 B4** - the CRC16-XMODEM checksum (without the start marker)
+* **A5 5A** - the start marker
+* 02 0D - the id (maybe it has some structure)
+* 03 - number of the argument bytes
+* 0D 64 00 - the arguments
+* **59 B4** - the CRC16-XMODEM checksum (without the start marker)
 
 
 #### ESP32->the gimbal's STM32F103
