@@ -1,6 +1,8 @@
-This is a simplified version of the project, not changing the internal WG2X implementation of the gimbal part, but taking over the control over gimbal. It will be capable of setting the gimbal angles, running scripts, receiving mavlink, providing telemetry, etc.
+This is a simplified version of the project, not changing the internal WG2X implementation of the gimbal part, but taking over the control over gimbal. It will be capable of setting the gimbal angles, running scripts, receiving mavlink, providing telemetry, etc. It provides a dedicated firmware for ESP32 Wroom being the part of the gimbal motherboard (the yaw module as called in STorM32). 
 
-The project aims to provide a dedicated firmware for ESP32 Vroom. 
+Unfortunately, the [gimbal internal communication protocol](https://github.com/maciek252/Sztorm32/wiki/Communication-protocol-between-ESP32-and-STM32) seems not to provide commands for changing the gimbal position according to some absolute or relative frame of reference. However, as this project shows, this key feature can be implemented by the algorithm providing input to the virtual joystick controlling gimbal movements, as it is available in the Android Feyiu-ON app. This plus the information about the gimbal position makes it possible to simulate the missing function.
+
+
 
 # Configuring the build environment and the IDE
 
