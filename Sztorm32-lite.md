@@ -1,4 +1,4 @@
-This is a simplified version of the project, not changing the internal WG2X implementation of the gimbal part, but taking over the control.
+This is a simplified version of the project, not changing the internal WG2X implementation of the gimbal part, but taking over the control over gimbal. It will be capable of setting the gimbal angles, running scripts, receiving mavlink, providing telemetry, etc.
 
 The project aims to provide a dedicated firmware for ESP32 Vroom. 
 
