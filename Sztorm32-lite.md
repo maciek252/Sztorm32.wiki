@@ -8,20 +8,28 @@ The test program has been created in the Arduino environment for ESP32. The foll
 
 1. Download and install an Eclipse IDE
 2. Choose the Sloeber Arduino extension from the Software Market and install it
-3. 
+3. Add the esp32 entry to the list (the last position), and restart.
 
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/Sloeber1.png" width=30% height=30% ></p>
 
+4. Add -fpermissive parameter in order to get rid of compilation errors:
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/Sloeber2.png" width=30% height=30% ></p>
+
+5. Set the board parameters:
 
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/Sloeber3.png" width=30% height=30% ></p>
 
+6. And now import the project and it should build:
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/Sloeber4.png" width=30% height=30% ></p>
 
 
 # Flashing the ESP32
 
+It is necessary to solder the following cables to ESP32:
+
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/WG2X_flashESP32.jpg" width=30% height=30% ></p>
+
+<p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/esp32-pinout-chip-ESP-WROOM-32.webp" width=30% height=30% ></p>
 
 # Listening to original protocol and issuing commands from a PC
 
