@@ -29,7 +29,7 @@ It is necessary to solder the following cables to ESP32:
 
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/WG2X_flashESP32.jpg" width=30% height=30% ></p>
 
-<p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/esp32-pinout-chip-ESP-WROOM-32.webp" width=30% height=30% ></p>
+<p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/esp32-pinout-chip-ESP-WROOM-32.webp" width=70%  ></p>
 
 # Listening to original protocol and issuing commands from a PC
 
