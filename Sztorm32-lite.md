@@ -4,7 +4,7 @@ The project aims to provide a dedicated firmware for ESP32 Vroom.
 
 # Flashing the ESP32
 
-![](https://github.com/maciek252/Sztorm32/blob/main/photo/WG2X_flashESP32.jpg| width=80)
+![wires](https://github.com/maciek252/Sztorm32/blob/main/photo/WG2X_flashESP32.jpg| width=80){:height="36px" width="36px"}
 
 # Listening to original protocol and issuing commands from a PC
 
