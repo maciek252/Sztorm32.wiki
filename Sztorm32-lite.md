@@ -6,20 +6,24 @@ The project aims to provide a dedicated firmware for ESP32 Vroom.
 
 The test program has been created in the Arduino environment for ESP32. The following steps have been needed in order to build it:
 
-1. Download and install an Eclipse IDE
-2. Choose the Sloeber Arduino extension from the Software Market and install it
-3. Add the esp32 entry to the list (the last position), and restart.
+1. Download and install the ESP-IDF environment
+
+https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html
+
+2. Download and install an Eclipse IDE
+3. Choose the Sloeber Arduino extension from the Software Market and install it
+4. Add the esp32 entry to the list (the last position), and restart.
 
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/Sloeber1.png" width=30% height=30% ></p>
 
-4. Add -fpermissive parameter in order to get rid of compilation errors:
+5. Add -fpermissive parameter in order to get rid of compilation errors:
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/Sloeber2.png" width=30% height=30% ></p>
 
-5. Set the board parameters:
+6. Set the board parameters:
 
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/Sloeber3.png" width=30% height=30% ></p>
 
-6. And now import the project and it should build:
+7. And now import the project and it should get built fine:
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/Sloeber4.png" width=30% height=30% ></p>
 
 
@@ -43,6 +47,18 @@ Then, entering into the ESP32 is somehow similar to STM32 as used in STorM32:
 2.   Connect CLK and EN wires to GND
 3.   Disconnect from GND first EN and then CLK 
 4.   Now ESP should be in the bootloader mode, what can be confirmed by issuing the esptool chip_id from a linux console. The answer with the chip id and parameters should be returned.
+
+# Downloading the original Feyiutech image
+
+It is possible (I've verified this many times) to reflash back the original image to ESP32, and then the gimbal works as if nothing has been modified. 
+
+* Downloading the image from ESP32 to disk (newer ESP-IDF versions also work):
+
+python esp-idf-v4.4.2/components/esptool_py/esptool/esptool.py -b 115200 read_flash 0 0x400000 flash_dump.bin
+
+* Uploading to ESP32:
+
+python ~/d/esp-idf/esp-idf-v4.4.2/components/esptool_py/esptool/esptool.py -b 115200 write_flash -z 0x400000 flash_dump.bin
 
 # Listening to original protocol and issuing commands from a PC
 
