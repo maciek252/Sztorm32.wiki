@@ -45,7 +45,7 @@ a telemetry frame:
 
 
 
-# setting configuration parameters on the gimbal:
+# set a configuration parameter:
 
 02 0d 03 PARAMETER_CODE VALUE1 VALUE2 (the number of values can be different)
 
@@ -63,7 +63,7 @@ The PARAMETER_CODE can be (not all possibilities covered yet):
 *	TimelapseTiltingSpeed = 0x15,
 *	HorizontalCalibration = 0x16
 
-# getting a configuration parameters from the gimbal:
+# get a configuration parameter from the gimbal:
 
 * 02 0e 01 PARAMETER_CODE
 
