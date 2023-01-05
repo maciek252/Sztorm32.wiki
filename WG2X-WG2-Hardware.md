@@ -62,3 +62,9 @@ Connected to STM32.
 - Yaw - Roll:    TX RX GND GND +3.3V +3.3V +VBAT +VBAT
 - Roll - Pitch   TX RX GND GND +3.3V +VBAT
 - Pitch - IMU    it's SPI + 3.3V + GND
+
+# Differences between WG2 and WG2X
+
+* WG2X has yaw-roll arm bent at a not-right angle, so that the camera can be accessed without being removed from the gimbal
+
+* WG2 is more water-proof than WG2X (IP66 vs splashproof). All the WG2's printed circuits are protected with a waterproof films and are very thin, which makes soldering (not to mention replacing chips) very difficult. On the contrary, the WG2X boards are very good for soldering, and replacing elements is not a problem at all.
