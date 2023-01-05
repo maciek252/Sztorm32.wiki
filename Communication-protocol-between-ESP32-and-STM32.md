@@ -54,3 +54,21 @@ C8 02 - roll pos
 F5 BB B8 - yaw pos
 
 CRC1 CRC2
+
+# setting configuration parameters on the gimbal:
+
+02 0d 03 PARAMETER_CODE VALUE1 VALUE2 (the number of values can be different)
+
+The PARAMETER_CODE can be (not all possibilities covered yet):
+
+*	ReversePanningControlBool = 0x0A,
+*	ReverseTiltingControlBool = 0x0B,
+*	TiltingSpeed = 0x0C,
+*	PanningSpeed = 0x0D,
+*	MotorStrengthTiltAxis = 0x07,
+*	MotorStrengthPanAxis = 0x09,
+*	MotorStrengthRollAxis = 0x08,
+*	Scene = 0x12,
+*	TimelapsePanningSpeed = 0x14,
+*	TimelapseTiltingSpeed = 0x15,
+*	HorizontalCalibration = 0x16
