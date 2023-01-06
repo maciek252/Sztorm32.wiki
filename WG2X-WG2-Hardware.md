@@ -38,7 +38,7 @@ ESP32 pins:
 
 ## Reading the battery voltage
 
-Readings of analog input from the 34 pin, with the hours. The gimbal was switched on
+Readings of analog input from the 34 pin, with the hours. The gimbal was switched on and initially disconnected from the USB:
 
 -  15:12 1453
 -  16:49 1350
