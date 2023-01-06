@@ -31,6 +31,8 @@ https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.ht
 
 # Flashing the ESP32
 
+In order to open the gimbal case, pry the rubber pads on the bottom. Under them, there are 4 hex screws which need to be removed. That's all.
+
 It is necessary to solder the following cables to ESP32:
 
 <p style="text-align:center;"><img src="https://github.com/maciek252/Sztorm32/blob/main/photo/WG2X_flashESP32.jpg" width=30% height=30% ></p>
