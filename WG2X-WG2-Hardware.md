@@ -32,7 +32,7 @@ ESP32 pins:
 - 16 serial RX to STM32
 - 17 serial TX to STM32
 
-- 26 left button
+- 26 left function button
 
 - 34 battery voltage
 
