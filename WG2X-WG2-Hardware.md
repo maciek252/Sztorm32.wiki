@@ -27,6 +27,7 @@ ESP32 pins:
 - 32 blue front led
 - 23 green side led
 - 25 red side led
+- 12 blue side led ?
 
 - 16 serial RX to STM32
 - 17 serial TX to STM32
