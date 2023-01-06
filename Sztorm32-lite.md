@@ -66,6 +66,8 @@ python ~/d/esp-idf/esp-idf-v4.4.2/components/esptool_py/esptool/esptool.py -b 11
 
 # Listening to original protocol and issuing commands from a PC
 
+I've used this setup for issuing the commands from a laptop (without reflashing the ESP32) and listening the gimbal answers. It's not needed for flashing nor running the Sztorm32-lite project.
+
 [[https://github.com/maciek252/Sztorm32/blob/main/photo/WG2Xboard.jpg]]
 
 after connecting the interface and selecting the baudrate of 115200, the python script Sztorm32-Lite/pyserial1.py can be used for issuing commands, and the telemetry from the gimbal will be received.
